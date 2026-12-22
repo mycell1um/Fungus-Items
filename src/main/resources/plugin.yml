@@ -1,0 +1,9 @@
+name: FungusItems
+description: $description
+version: '${version}'
+
+main: me.mycellium.fungusItems.FungusItems
+api-version: '26.1.2'
+load: POSTWORLD
+
+authors: [ mycellium ]
